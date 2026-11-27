@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="موقع تجريبي لتعلم تصميم المواقع ونشرها">
+<title>موقعي التجريبي</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/script.js" defer></script>
+</head>
+<body>
+<header><a class="logo" href="#home">✦ موقعي التجريبي</a>
+<nav aria-label="القائمة">
+<button class="tab active" data-page="home">الرئيسية</button>
+<button class="tab" data-page="about">من نحن</button>
+<button class="tab" data-page="services">الخدمات</button>
+<button class="tab" data-page="contact">تواصل معنا</button>
+</nav></header>
+<main>
+<section class="hero" id="home">
+<span class="eyebrow">مشروع تدريب HTML + CSS + JavaScript</span>
+<h1>أهلاً بك في موقعي الأول!</h1>
+<p>موقع تجريبي متعدد الأقسام والملفات. جرّب الأزرار وتعلم كيف تنشره على الإنترنت.</p>
+<div class="actions">
+<button class="primary" data-go="services">اكتشف الخدمات</button>
+<a class="button" href="https://www.instagram.com/mv.231/" target="_blank" rel="noopener noreferrer">حساب Instagram ↗</a>
+</div><p id="notice" aria-live="polite"></p>
+</section>
+<section class="content">
+<article class="page show" id="page-home"><h2>الرئيسية</h2><p>تعرف على الملفات الثلاثة الأساسية في هذا المشروع.</p>
+<div class="cards"><div class="card"><h3>HTML</h3><p>يبني هيكل الصفحة والعناوين والأزرار.</p></div>
+<div class="card"><h3>CSS</h3><p>يتحكم في الألوان والتصميم والتنسيق.</p></div>
+<div class="card"><h3>JavaScript</h3><p>يجعل الأزرار والقائمة تفاعلية.</p></div></div></article>
+<article class="page" id="page-about"><h2>من نحن؟</h2><p>هذه صفحة تعريفية. غيّر النص من ملف index.html.</p><button id="about-button" class="primary">جرّب هذا الزر</button></article>
+<article class="page" id="page-services"><h2>الخدمات</h2><div class="cards">
+<div class="card"><h3>تصميم المواقع</h3><p>صفحات متجاوبة للهاتف والكمبيوتر.</p></div>
+<div class="card"><h3>إدارة المحتوى</h3><p>تنظيم النصوص والصور والأقسام.</p></div>
+<div class="card"><h3>التعلّم</h3><p>تجربة الأكواد وفهمها.</p></div></div></article>
+<article class="page" id="page-contact"><h2>تواصل معنا</h2><p>نموذج تدريبي لا يرسل البيانات إلى خادم.</p>
+<form id="contact-form"><label for="visitor-name">اكتب اسمك:</label><input id="visitor-name" placeholder="اسمك هنا"><button class="primary">إرسال تجريبي</button></form></article>
+</section></main><footer>© 2026 موقعي التجريبي — مشروع للتعلّم</footer>
+</body></html>

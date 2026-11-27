@@ -1,0 +1,19 @@
+:root{--gold:#d6a64f;--panel:#242424;--muted:#c4c0b8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;font-family:Tahoma,Arial,sans-serif;color:#fff;background:radial-gradient(circle at top right,#45351d,#171717 48%,#101010)}
+header{padding:20px 7%;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;border-bottom:1px solid #ffffff20;background:#111a}
+.logo{color:var(--gold);font-size:1.3rem;font-weight:bold;text-decoration:none}
+nav,.actions{display:flex;gap:8px;flex-wrap:wrap}
+button,.button{border:1px solid #ffffff24;border-radius:12px;padding:11px 16px;background:#303030;color:white;cursor:pointer;font:inherit;text-decoration:none;transition:.2s}
+button:hover,.button:hover{transform:translateY(-2px);border-color:var(--gold)}
+.tab.active,.primary{background:var(--gold);color:#171717;border-color:var(--gold);font-weight:bold}
+main{width:min(1000px,88%);margin:48px auto}.hero{text-align:center;padding:48px 30px;border:1px solid #ffffff20;border-radius:24px;background:linear-gradient(135deg,#29231a,#202020);box-shadow:0 18px 50px #0005}
+.eyebrow{color:var(--gold);font-weight:bold}h1{font-size:clamp(2rem,5vw,3.4rem);margin:14px 0}
+p{line-height:1.9;color:var(--muted)}.actions{justify-content:center;margin-top:24px}
+.content{margin-top:22px}.page{display:none;padding:28px;border-radius:20px;background:var(--panel);border:1px solid #ffffff18}
+.page.show{display:block;animation:fade .25s ease}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-top:20px}
+.card{padding:20px;border-radius:16px;background:#303030;border:1px solid #ffffff15}.card h3{color:var(--gold);margin-top:0}
+form{display:flex;align-items:center;gap:12px;flex-wrap:wrap}input{padding:12px;border-radius:10px;border:1px solid #777;background:#181818;color:white;font:inherit}
+#notice{min-height:28px;color:var(--gold)}footer{text-align:center;padding:25px;color:#999;border-top:1px solid #ffffff18}
+@keyframes fade{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:600px){header{justify-content:center}nav{justify-content:center}.hero{padding:35px 18px}form{align-items:stretch;flex-direction:column}input,form button{width:100%}}
